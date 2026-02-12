@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net462</TargetFramework>
+    <RootNamespace>Apitest.DAL</RootNamespace>
+    <AssemblyName>Apitest.DAL</AssemblyName>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net462</TargetFramework>
+    <RootNamespace>Apitest.BLL</RootNamespace>
+    <AssemblyName>Apitest.BLL</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Apitest.DAL\Apitest.DAL.csproj" />
+  </ItemGroup>
+
+</Project>
